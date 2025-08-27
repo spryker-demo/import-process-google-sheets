@@ -254,6 +254,26 @@ class ImportProcessGoogleSheetsConfig extends AbstractBundleConfig
     /**
      * @var string
      */
+    protected const IMPORT_TYPE_SERVICE_POINT = 'service-point';
+
+    /**
+     * @var string
+     */
+    protected const IMPORT_TYPE_SERVICE_POINT_ADDRESS = 'service-point-address';
+
+    /**
+     * @var string
+     */
+    protected const IMPORT_TYPE_SERVICE = 'service';
+
+    /**
+     * @var string
+     */
+    protected const IMPORT_TYPE_SERVICE_TYPE = 'service-type';
+
+    /**
+     * @var string
+     */
     protected const IMPORT_TYPE_STOCK = 'stock';
 
     /**
@@ -314,6 +334,10 @@ class ImportProcessGoogleSheetsConfig extends AbstractBundleConfig
             static::IMPORT_TYPE_PRODUCT_OFFER_STOCK,
             static::IMPORT_TYPE_PRODUCT_RELATION,
             static::IMPORT_TYPE_STOCK,
+            static::IMPORT_TYPE_SERVICE_POINT,
+            static::IMPORT_TYPE_SERVICE_POINT_ADDRESS,
+            static::IMPORT_TYPE_SERVICE,
+            static::IMPORT_TYPE_SERVICE_TYPE,
         ];
     }
 
