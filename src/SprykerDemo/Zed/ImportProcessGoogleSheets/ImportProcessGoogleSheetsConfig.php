@@ -264,6 +264,11 @@ class ImportProcessGoogleSheetsConfig extends AbstractBundleConfig
     /**
      * @var string
      */
+    protected const IMPORT_TYPE_SERVICE_POINT_STORE = 'service-point-store';
+
+    /**
+     * @var string
+     */
     protected const IMPORT_TYPE_SERVICE = 'service';
 
     /**
@@ -336,6 +341,7 @@ class ImportProcessGoogleSheetsConfig extends AbstractBundleConfig
             static::IMPORT_TYPE_STOCK,
             static::IMPORT_TYPE_SERVICE_POINT,
             static::IMPORT_TYPE_SERVICE_POINT_ADDRESS,
+            static::IMPORT_TYPE_SERVICE_POINT_STORE,
             static::IMPORT_TYPE_SERVICE,
             static::IMPORT_TYPE_SERVICE_TYPE,
         ];
